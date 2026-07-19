@@ -1,6 +1,8 @@
 ﻿# ImageViewer
 
-ImageViewer 是一个基于 Avalonia 的跨平台图片查看器示例项目，目标框架为 .NET 10。项目用于演示桌面端图片查看、缩放、旋转、目录浏览以及 Linux deb 包发布等能力。
+[English](README.en-us.md) | 简体中文
+
+ImageViewer 是一个基于 Avalonia 的跨平台图片查看器项目，目标框架为 .NET 10。项目用于桌面端图片查看、缩放、旋转、目录浏览。
 
 ## 功能特性
 
@@ -122,9 +124,12 @@ dotnet publish -r linux-loongarch64 -c release --self-contained true -t:CreateDe
 
 完成发布之后，可以在 `artifacts\publish\ImageViewer` 里面找到发布内容，取出 deb 包即可。
 
+## 感谢
+
+- [SixLabors.ImageSharp](https://github.com/SixLabors/ImageSharp)：感谢这个库提供多媒体解析能力。
+
 ## 参考文档
 
 - [Avalonia 官方文档](https://docs.avaloniaui.net/)
 - [Packaging.DebUOS 专门为 dotnet 应用制作 UOS 安装包 - lindexi - 博客园](https://www.cnblogs.com/lindexi/p/17995729)
-- [dotnet 解决使用本地不安全 http 的 NuGet 源 NU1803 警告或构建失败问题 - lindexi - 博客园](https://www.cnblogs.com/lindexi/p/18312649)
 - [使用 PublishAotClang 轻松交叉编译 Linux Native AOT - jiulang - 博客园](https://www.cnblogs.com/kewei/p/20887495 )
