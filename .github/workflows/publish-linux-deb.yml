@@ -1,9 +1,9 @@
-name: Publish Linux deb packages
+﻿name: Publish Linux deb packages
 
 on:
   push:
     branches:
-      - ImageViewer
+      - main
 
 permissions:
   contents: read
