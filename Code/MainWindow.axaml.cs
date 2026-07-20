@@ -617,6 +617,7 @@ public partial class MainWindow : Window
     private void ToggleFullscreen()
     {
         _isFullscreen = !_isFullscreen;
+        UpdateViewerHostGridPlacement();
         WindowState = _isFullscreen ? WindowState.FullScreen : WindowState.Normal;
         FullscreenButton.Content = _isFullscreen ? "退出全屏" : "全屏";
         ViewerHost.Background = SolidColorBrush.Parse(_isFullscreen ? "#000000" : "#1A1A1A");
@@ -637,6 +638,12 @@ public partial class MainWindow : Window
         {
             SetFitMode(showIndicator: false);
         }
+    }
+
+    private void UpdateViewerHostGridPlacement()
+    {
+        Grid.SetRow(ViewerHost, _isFullscreen ? 0 : 1);
+        Grid.SetRowSpan(ViewerHost, _isFullscreen ? 3 : 1);
     }
 
     private void ShowChromeIfFullscreen()
